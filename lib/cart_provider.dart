@@ -5,7 +5,6 @@ class CartProvider  extends ChangeNotifier{
 
   void addProduct(Map<String,dynamic> product){
     cart.add(product);
-    print("Product added: $cart");
     notifyListeners();
   }
   void removeProduct(Map<String,dynamic> product){

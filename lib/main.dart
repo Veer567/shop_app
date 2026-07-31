@@ -54,6 +54,7 @@ import 'package:provider/provider.dart';
 import 'package:shop_app/cart_provider.dart';
 import 'package:shop_app/main_screen.dart';
 
+
 void main() {
   runApp(const MyApp());
 }
@@ -115,3 +116,4 @@ class MyApp extends StatelessWidget {
     );
   }
 }
+
